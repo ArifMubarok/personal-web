@@ -1,30 +1,49 @@
 @import "tailwindcss";
 
 :root {
-  /* Paper and ink: the page reads like a printed CV. */
-  --bg: #f7f6f1;
-  --surface: #ffffff;
-  --line: #e2dfd6;
-  --ink: #16191d;
-  --muted: #555b62;
-  /* One accent, kept for the headline phrase, the primary action and link hovers. */
-  --accent: #0b6e4f;
+  /* Dark dashboard: near-black canvas, raised panels, hairline borders. */
+  --bg: #0b0e11;
+  --surface: #11161b;
+  --surface-2: #171d24;
+  --line: #232b34;
+  --leader: #34404c;
+  --ink: #e6edf3;
+  --muted: #93a1ae;
+  /* Terminal green: prompts, key figures, primary action. */
+  --accent: #3ddc97;
+  --accent-hover: #6ae8b2;
 
   --margin-outer: clamp(16px, 5vw, 64px);
+}
+
+:root[data-theme="light"] {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #eceff3;
+  --line: #dde2e8;
+  --leader: #c3cad2;
+  --ink: #14181d;
+  --muted: #55606b;
+  --accent: #0a7d52;
+  --accent-hover: #08653f;
 }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
   --color-line: var(--line);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
   --font-sans: var(--nf-plex), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--nf-newsreader), Georgia, serif;
+  --font-mono: var(--nf-mono), ui-monospace, Menlo, monospace;
 }
 
 html {
+  color-scheme: dark;
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
   background: var(--bg);
@@ -41,7 +60,7 @@ body {
 
 ::selection {
   background: var(--accent);
-  color: #fff;
+  color: var(--bg);
 }
 
 a[href],
@@ -60,6 +79,23 @@ button:disabled {
   border-radius: 2px;
 }
 
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* Terminal label: small mono line with a green prompt, used above section headings. */
+.prompt::before {
+  content: "$ ";
+  color: var(--accent);
+}
+
+/* Dashboard panel: raised surface with a hairline border and a mono title bar. */
+.panel {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 12px;
+}
+
 /* Identity motif: an invoice line item. Label, dotted leader, figure on the right. */
 .line-item {
   display: flex;
@@ -72,7 +108,7 @@ button:disabled {
   order: 1;
   flex: 1 1 2rem;
   min-width: 1.5rem;
-  border-bottom: 2px dotted #c4bfb2;
+  border-bottom: 2px dotted var(--leader);
   transform: translateY(-0.3em);
 }
 

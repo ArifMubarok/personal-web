@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { basicInfo, socials } from "@/data/profile";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const links = [
   { href: "#experience", label: "Experience" },
@@ -23,9 +24,10 @@ export default function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-bg" style={{ paddingInline: "var(--margin-outer)" }}>
+    <header className="sticky top-0 z-50 border-b border-line bg-bg/90 backdrop-blur" style={{ paddingInline: "var(--margin-outer)" }}>
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6">
-        <a href="#top" className="inline-flex min-h-11 items-center font-serif text-lg font-semibold tracking-tight hover:text-accent">
+        <a href="#top" className="inline-flex min-h-11 items-center font-mono text-[15px] hover:text-accent">
+          <span aria-hidden className="mr-1.5 text-accent">~/</span>
           {basicInfo.name}
         </a>
 
@@ -33,19 +35,22 @@ export default function Header() {
           <ul className="flex items-center gap-1">
             {links.map((link) => (
               <li key={link.href}>
-                <a href={link.href} className="rounded-md px-3 py-2 text-[15px] text-muted hover:bg-surface hover:text-ink">
+                <a href={link.href} className="rounded-md px-3 py-2 font-mono text-sm text-muted hover:bg-surface hover:text-accent">
                   {link.label}
                 </a>
               </li>
             ))}
-            <li className="ml-2">
+            <li className="ml-1">
+              <ThemeToggle className="size-10" />
+            </li>
+            <li className="ml-1">
               <a
                 href={socials.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md border border-ink px-3.5 py-2 text-[15px] font-normal hover:bg-ink hover:text-white"
+                className="rounded-md border border-accent px-3.5 py-2 font-mono text-sm text-accent hover:bg-accent hover:text-bg"
               >
-                Résumé (PDF)
+                Resume (PDF)
               </a>
             </li>
           </ul>
@@ -53,7 +58,7 @@ export default function Header() {
 
         <button
           type="button"
-          className="min-h-11 rounded-md border border-line px-3.5 text-[15px] font-medium hover:border-ink md:hidden"
+          className="min-h-11 rounded-md border border-line px-3.5 font-mono text-sm hover:border-accent md:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen((v) => !v)}
@@ -70,20 +75,23 @@ export default function Header() {
                 <a
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="flex min-h-12 items-center border-b border-line text-lg hover:text-accent"
+                  className="flex min-h-12 items-center border-b border-line font-mono text-base hover:text-accent"
                 >
                   {link.label}
                 </a>
               </li>
             ))}
+            <li className="mt-4">
+              <ThemeToggle />
+            </li>
             <li>
               <a
                 href={socials.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-4 flex min-h-12 items-center justify-center rounded-md border border-ink text-base font-normal hover:bg-ink hover:text-white"
+                className="mt-3 flex min-h-12 items-center justify-center rounded-md border border-accent font-mono text-sm text-accent hover:bg-accent hover:text-bg"
               >
-                Résumé (PDF)
+                Resume (PDF)
               </a>
             </li>
           </ul>
