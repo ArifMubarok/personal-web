@@ -32,7 +32,7 @@ export default function Contact() {
               href={socials.resume}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex min-h-14 items-center rounded-md border border-white/40 px-6 font-medium hover:border-white hover:bg-white/10"
+              className="flex min-h-14 items-center rounded-md border border-white/40 px-6 font-normal hover:border-white hover:bg-white/10"
             >
               Read my résumé (PDF)
             </a>

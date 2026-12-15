@@ -28,7 +28,7 @@ export default function Intro() {
               href={socials.resume}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-12 items-center rounded-md border border-ink px-6 font-medium hover:bg-ink hover:text-white"
+              className="inline-flex min-h-12 items-center rounded-md border border-ink px-6 font-normal hover:bg-ink hover:text-white"
             >
               Read my résumé (PDF)
             </a>

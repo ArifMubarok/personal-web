@@ -43,7 +43,7 @@ export default function Header() {
                 href={socials.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md border border-ink px-3.5 py-2 text-[15px] font-medium hover:bg-ink hover:text-white"
+                className="rounded-md border border-ink px-3.5 py-2 text-[15px] font-normal hover:bg-ink hover:text-white"
               >
                 Résumé (PDF)
               </a>
@@ -81,7 +81,7 @@ export default function Header() {
                 href={socials.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-4 flex min-h-12 items-center justify-center rounded-md border border-ink text-base font-medium hover:bg-ink hover:text-white"
+                className="mt-4 flex min-h-12 items-center justify-center rounded-md border border-ink text-base font-normal hover:bg-ink hover:text-white"
               >
                 Résumé (PDF)
               </a>
