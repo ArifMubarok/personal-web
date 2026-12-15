@@ -25,7 +25,7 @@ Site content lives in [`src/data/profile.ts`](src/data/profile.ts), which the co
 ## Capabilities and Constraints
 
 - Static export only (`next build` → `out/`), Next.js 16 App Router, Tailwind CSS v4, TypeScript, GitHub Pages hosting with a custom domain (CNAME). Code is pushed to both `github` (GitHub, deploys) and `origin` (GitLab mirror).
-- Light theme only, on purpose: the site is a CV meant to be read (and printed) by recruiters. The visual system is documented in [`DESIGN.md`](DESIGN.md) (dial ENERGY 2 / RHYTHM 2 / MOTION 1).
+- Dark by default, with a light theme behind an icon toggle in the header. The visual system (dark dashboard, terminal labels, editorial headlines) is documented in [`DESIGN.md`](DESIGN.md) (dial ENERGY 3 / RHYTHM 2 / MOTION 1).
 - Motion is limited to hover and focus states; there are no scroll animations or loops.
 - Fonts are self-hosted at build time through `next/font` (Newsreader, IBM Plex Sans). The page makes no runtime third-party requests.
 - English proficiency should read as "Professional working proficiency (written)" — strong written English, limited spoken practice.
@@ -43,7 +43,7 @@ Name: Arif Rahman Mubarok. Tagline stays "Software Engineer." Voice is direct an
 - Five certifications (Udemy, Sololearn ×2, Dicoding ×2) and university achievements. There are no verification links, so the site makes no "verified" claim.
 - Resume PDF via Google Drive link (update when the CV revision changes).
 - Profile photo at `public/profile.webp` (source: `docs/profile.jpeg`).
-- One archival photo is used, on the e-Invoice flagship: Account Book Ledger (CC0, The Met), credited in the footer. Other images in `public/img/` are unused.
+- The e-Invoice flagship card is text only; the ledger photo was removed. Images in `public/img/` are unused.
 - No testimonials, case studies, or press exist — do not fabricate any.
 
 ## Product Principles
