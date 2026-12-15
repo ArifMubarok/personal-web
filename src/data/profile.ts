@@ -11,11 +11,11 @@ export const bio = {
   short:
     "Software Engineer specializing in Malaysia’s IRB-compliant e-Invoice integration, alongside retail systems (POS, ERP, and Loyalty platforms) used by hundreds of thousands of active customers.",
   long:
-    "I’m a Software Engineer based in Jakarta, currently leading a team of up to 3 engineers across concurrent retail projects spanning POS, ERP (Merchandising & HRIS), and Loyalty solutions for clients in Indonesia and Malaysia. A core focus of my work is Malaysia’s IRB-compliant e-Invoice integration, from processing structured data files to architecting a bulk submission pipeline that batches up to 50 invoices per request, improving throughput while meeting strict regulatory constraints. I stay hands-on in development while managing team workload, task distribution, and cross-functional alignment with Operations and Project Management. My broader background spans backend-focused fullstack engineering, from digital library platforms handling large file uploads to POS systems serving real retail operations at scale.",
+    "I’m a Software Engineer based in Jakarta, where I previously led a team of up to 3 engineers across concurrent retail projects spanning POS, ERP (Merchandising & HRIS), and Loyalty solutions for clients in Indonesia and Malaysia. A core focus of my work is Malaysia’s IRB-compliant e-Invoice integration, from processing structured data files to architecting a bulk submission pipeline that batches up to 50 invoices per request, improving throughput while meeting strict regulatory constraints. I stayed hands-on in development while managing team workload, task distribution, and cross-functional alignment with Operations and Project Management. My broader background spans backend-focused fullstack engineering, from digital library platforms handling large file uploads to POS systems serving real retail operations at scale.",
   letter: [
-    "I’m a Software Engineer based in Jakarta, currently leading a team of up to 3 engineers across concurrent retail projects spanning POS, ERP (Merchandising & HRIS), and Loyalty solutions for clients in Indonesia and Malaysia.",
+    "I’m a Software Engineer based in Jakarta, where I previously led a team of up to 3 engineers across concurrent retail projects spanning POS, ERP (Merchandising & HRIS), and Loyalty solutions for clients in Indonesia and Malaysia.",
     "A core focus of my work is Malaysia’s IRB-compliant e-Invoice integration, from processing structured data files to architecting a bulk submission pipeline that batches up to 50 invoices per request, improving throughput while meeting strict regulatory constraints.",
-    "I stay hands-on in development while managing team workload, task distribution, and cross-functional alignment with Operations and Project Management.",
+    "I stayed hands-on in development while managing team workload, task distribution, and cross-functional alignment with Operations and Project Management.",
     "My broader background spans backend-focused fullstack engineering, from digital library platforms handling large file uploads to POS systems serving real retail operations at scale.",
   ],
 };
@@ -64,7 +64,7 @@ export const experience: ExperienceEntry[] = [
   {
     company: "Alturian Indonesia",
     location: "Jakarta Selatan, Indonesia",
-    highlight: "Batches IRB e-Invoice submissions 50 at a time; leads a 3-engineer team",
+    highlight: "Batches IRB e-Invoice submissions 50 at a time; previously led a 3-engineer team",
     years: "2024 to now",
     roles: [
       {
@@ -179,7 +179,7 @@ export const socials = {
 export const intro = {
   headline: { before: "I build the retail and", accent: "e\u2011invoicing systems", after: "that stores in Indonesia and Malaysia run on." },
   summary:
-    "Software Engineer at Alturian Indonesia in Jakarta. I lead a team of up to 3 engineers and stay hands-on in the code, across POS, ERP (Merchandising and HRIS) and Loyalty platforms.",
+    "Software Engineer at Alturian Indonesia in Jakarta. I previously led a team of up to 3 engineers while staying hands-on in the code, across POS, ERP (Merchandising and HRIS) and Loyalty platforms.",
   availability: "Open to full-time roles and contract work. I usually reply within 24 hours.",
 };
 
