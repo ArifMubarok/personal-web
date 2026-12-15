@@ -1,58 +1,28 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-21T12:20:50Z",
-  "title": "Design System: Arif Rahman Mubarok — Personal Site",
+  "generatedAt": "2026-11-09T13:08:38Z",
+  "title": "Design System: Arif Rahman Mubarok, Personal Site",
   "extensions": {
     "colorMeta": {
-      "stage-black": {
+      "paper": {
         "role": "neutral-ground",
-        "displayName": "Stage Black",
-        "canonical": "#000000",
+        "displayName": "Paper",
+        "canonical": "#f7f6f1",
         "tonalRamp": [
-          "#1a1a1a",
-          "#333333",
-          "#4c4c4c",
-          "#737373",
-          "#999999",
-          "#b8b8b8",
-          "#d9d9d9",
-          "#f2f2f2"
+          "#201e13",
+          "#413c25",
+          "#615a38",
+          "#928853",
+          "#b5ac7d",
+          "#cbc5a4",
+          "#e3e0ce",
+          "#f6f5ef"
         ]
       },
       "surface": {
         "role": "neutral-surface",
         "displayName": "Surface",
-        "canonical": "#0b0b0c",
-        "tonalRamp": [
-          "#18181b",
-          "#313135",
-          "#494950",
-          "#6e6e78",
-          "#95959d",
-          "#b4b4bb",
-          "#d7d7da",
-          "#f2f2f3"
-        ]
-      },
-      "surface-raised": {
-        "role": "neutral-surface-strong",
-        "displayName": "Surface Raised",
-        "canonical": "#18181b",
-        "tonalRamp": [
-          "#18181b",
-          "#303036",
-          "#484851",
-          "#6c6c7a",
-          "#93939f",
-          "#b3b3bc",
-          "#d6d6db",
-          "#f2f2f3"
-        ]
-      },
-      "hairline": {
-        "role": "neutral-border",
-        "displayName": "Hairline",
-        "canonical": "#262626",
+        "canonical": "#ffffff",
         "tonalRamp": [
           "#1a1a1a",
           "#333333",
@@ -62,150 +32,104 @@
           "#b8b8b8",
           "#d9d9d9",
           "#f2f2f2"
+        ]
+      },
+      "line": {
+        "role": "neutral-border",
+        "displayName": "Line",
+        "canonical": "#e2dfd6",
+        "tonalRamp": [
+          "#1e1c15",
+          "#3c372a",
+          "#5a533f",
+          "#867d5f",
+          "#aaa288",
+          "#c4beab",
+          "#dfdcd2",
+          "#f4f3f0"
+        ]
+      },
+      "leader": {
+        "role": "neutral-motif",
+        "displayName": "Leader",
+        "canonical": "#c4bfb2",
+        "tonalRamp": [
+          "#1d1b16",
+          "#3a362c",
+          "#575142",
+          "#827a64",
+          "#a69f8b",
+          "#c1bcae",
+          "#dedbd4",
+          "#f4f3f1"
         ]
       },
       "ink": {
         "role": "text-primary",
         "displayName": "Ink",
-        "canonical": "#fafafa",
+        "canonical": "#16191d",
         "tonalRamp": [
-          "#1a1a1a",
-          "#333333",
-          "#4c4c4c",
-          "#737373",
-          "#999999",
-          "#b8b8b8",
-          "#d9d9d9",
-          "#f2f2f2"
+          "#16191d",
+          "#2c323a",
+          "#424b57",
+          "#637082",
+          "#8b97a7",
+          "#aeb6c1",
+          "#d4d8de",
+          "#f0f2f4"
         ]
       },
       "muted": {
         "role": "text-secondary",
         "displayName": "Muted",
-        "canonical": "#a3a3a3",
+        "canonical": "#555b62",
         "tonalRamp": [
-          "#1a1a1a",
-          "#333333",
-          "#4c4c4c",
-          "#737373",
-          "#999999",
-          "#b8b8b8",
-          "#d9d9d9",
-          "#f2f2f2"
+          "#18191b",
+          "#2f3337",
+          "#474c52",
+          "#6b727b",
+          "#9298a0",
+          "#b3b7bd",
+          "#d6d9db",
+          "#f1f2f3"
         ]
       },
-      "dim": {
-        "role": "text-tertiary",
-        "displayName": "Dim",
-        "canonical": "#85858e",
-        "tonalRamp": [
-          "#19191a",
-          "#313135",
-          "#4a4a4f",
-          "#6e6e77",
-          "#95959d",
-          "#b5b5ba",
-          "#d7d7da",
-          "#f2f2f3"
-        ]
-      },
-      "signal-red": {
+      "accent": {
         "role": "accent",
-        "displayName": "Signal Red",
-        "canonical": "#ef4444",
+        "displayName": "Accent Green",
+        "canonical": "#0b6e4f",
         "tonalRamp": [
-          "#2f0404",
-          "#5e0808",
-          "#8d0c0c",
-          "#d31212",
-          "#ef4343",
-          "#f47b7b",
-          "#f9b9b9",
-          "#fde8e8"
+          "#052e21",
+          "#095d43",
+          "#0e8b64",
+          "#15d196",
+          "#46ecb8",
+          "#7df2cd",
+          "#b9f8e4",
+          "#e8fdf6"
         ]
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "Hero lines, the About me title and the word band: Inter 900, uppercase, line-height 0.85, -0.05em."
-      },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Section titles and feature titles: Inter 900, -0.05em."
-      },
-      "quote": {
-        "displayName": "Quote",
-        "purpose": "The Core Focus statement: Inter 700 with a dimmed clause and a Playfair italic close."
-      },
-      "accent-serif": {
-        "displayName": "Accent Serif",
-        "purpose": "Playfair Display italic, at most one phrase per headline, plus the name line on certificate cards."
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Newsreader 500 for the H1, section titles, role and card titles."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Running text in Muted, 16px; 18-20px for feature descriptions and the Core Focus lead."
+        "purpose": "IBM Plex Sans 17px for running text; 15px for secondary lines."
       },
-      "eyebrow": {
-        "displayName": "Eyebrow",
-        "purpose": "11px 600 uppercase kickers with 0.3em tracking."
-      },
-      "mono-label": {
-        "displayName": "Mono Label",
-        "purpose": "JetBrains Mono for the clock, date tags, feature counters and the page counter."
-      },
-      "signature": {
-        "displayName": "Signature",
-        "purpose": "Alex Brush, for the 'Arif' signature in Core Focus only."
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Newsreader tabular figures on the right of invoice line items."
       }
     },
-    "shadows": [
-      {
-        "name": "sheet-lift",
-        "value": "0 -30px 60px rgba(0,0,0,0.8)",
-        "purpose": "The statistics sheet sliding over Core Focus."
-      },
-      {
-        "name": "floating-button",
-        "value": "0 10px 40px rgba(0,0,0,0.6)",
-        "purpose": "Back-to-top button."
-      },
-      {
-        "name": "paper-card",
-        "value": "Tailwind shadow-2xl",
-        "purpose": "Paper-white work cards over their blurred backdrop."
-      }
-    ],
+    "shadows": [],
     "motion": [
       {
-        "name": "reveal",
-        "value": "opacity, translateY(28px) and blur(6px), 0.8s cubic-bezier(0.16,1,0.3,1)",
-        "purpose": "Scroll entrance staggered by --reveal-delay."
-      },
-      {
-        "name": "count-up",
-        "value": "0 to value, ease-out-quart, 1.6s",
-        "purpose": "Headline stats, written to textContent once 40% visible."
-      },
-      {
-        "name": "word-band",
-        "value": "translate3d mapped to scroll progress",
-        "purpose": "The giant ENGINEER word drifting sideways."
-      },
-      {
-        "name": "marquee",
-        "value": "translateX(0 to -50%), linear infinite, --marquee-speed",
-        "purpose": "Tech logos and contact ribbons; data-reverse flips direction."
-      },
-      {
-        "name": "cube-spin",
-        "value": "rotateY 360deg at rotateX(-24deg) rotateZ(8deg), 18s linear infinite",
-        "purpose": "Feature cubes."
-      },
-      {
-        "name": "pulse",
-        "value": "expanding green ring, 2s infinite",
-        "purpose": "The live dot on the statistics pill."
+        "name": "hover-focus",
+        "value": "colour and underline changes, 2px green focus outline",
+        "purpose": "MOTION 1: the only motion on the page."
       }
     ],
     "breakpoints": [
@@ -227,115 +151,74 @@
     {
       "name": "Primary Button",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Ink pill with black text and a leading icon. 'Hire Me'.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\">Hire Me</a>",
-      "css": ".ds-btn-primary { display:inline-flex; align-items:center; gap:12px; border-radius:9999px; background:#fafafa; color:#000; padding:20px 40px; font:700 18px Inter, sans-serif; text-decoration:none; transition:transform 150ms ease; } .ds-btn-primary:hover { transform:translateY(-2px); } .ds-btn-primary:focus-visible { outline:2px solid #fafafa; outline-offset:3px; }"
+      "description": "Green fill, white text, 6px radius. 'Email me'.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Email me</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:6px;background:#0b6e4f;color:#fff;font:500 17px 'IBM Plex Sans',sans-serif;text-decoration:none}.ds-btn-primary:hover{background:#0a5c42}.ds-btn-primary:focus-visible{outline:2px solid #0b6e4f;outline-offset:3px}"
     },
     {
       "name": "Outline Button",
       "kind": "button",
-      "refersTo": "button-outline",
-      "description": "Transparent pill with a hairline border. 'View My Resume'.",
-      "html": "<a class=\"ds-btn-outline\" href=\"#\">View My Resume</a>",
-      "css": ".ds-btn-outline { display:inline-flex; align-items:center; gap:12px; border-radius:9999px; border:1px solid #262626; color:#fafafa; padding:20px 40px; font:700 18px Inter, sans-serif; text-decoration:none; transition:border-color 150ms ease; } .ds-btn-outline:hover { border-color:rgba(250,250,250,0.5); }"
+      "description": "Ink border that inverts on hover. 'Read my résumé (PDF)'.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Read my résumé (PDF)</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:6px;border:1px solid #16191d;color:#16191d;font:500 17px 'IBM Plex Sans',sans-serif;text-decoration:none}.ds-btn-outline:hover{background:#16191d;color:#fff}"
     },
     {
-      "name": "Icon Button",
-      "kind": "button",
-      "refersTo": "icon-button",
-      "description": "40px Surface Raised circle that inverts on hover.",
-      "html": "<a class=\"ds-icon-btn\" href=\"#\" aria-label=\"GitHub\">GH</a>",
-      "css": ".ds-icon-btn { display:grid; place-items:center; width:40px; height:40px; border-radius:9999px; background:rgba(24,24,27,0.8); color:#fafafa; text-decoration:none; } .ds-icon-btn:hover { background:#fafafa; color:#000; }"
+      "name": "Line Item",
+      "kind": "motif",
+      "description": "Label, dotted leader, serif figure on the right. The page's identity motif.",
+      "html": "<div class=\"ds-line\"><span>Invoices per IRB submission</span><b>50</b></div>",
+      "css": ".ds-line{display:flex;align-items:baseline;gap:12px;font:400 15px 'IBM Plex Sans',sans-serif;color:#16191d}.ds-line::after{content:'';order:1;flex:1;border-bottom:2px dotted #c4bfb2;transform:translateY(-.3em)}.ds-line b{order:2;font:500 24px Newsreader,serif}"
     },
     {
-      "name": "Nav Pill",
-      "kind": "navigation",
-      "description": "Blurred black track of section links; the active one gets a Surface Raised pill.",
-      "html": "<nav class=\"ds-nav\"><a class=\"is-active\" href=\"#\">Home</a><a href=\"#\">About</a><a href=\"#\">Work</a></nav>",
-      "css": ".ds-nav { display:inline-flex; gap:4px; padding:4px; border-radius:9999px; border:1px solid rgba(38,38,38,0.6); background:rgba(0,0,0,0.5); backdrop-filter:blur(12px); } .ds-nav a { padding:8px 20px; border-radius:9999px; font:700 14px Inter, sans-serif; color:#a3a3a3; text-decoration:none; } .ds-nav a.is-active, .ds-nav a:hover { color:#fafafa; } .ds-nav a.is-active { background:#18181b; }"
-    },
-    {
-      "name": "Core Focus Frame",
-      "kind": "container",
-      "description": "1px red-tinted frame with 6px red corner squares.",
-      "html": "<div class=\"ds-frame\"><span></span><span></span><span></span><span></span><p class=\"ds-eyebrow\">Core focus</p></div>",
-      "css": ".ds-frame { position:relative; border:1px solid rgba(239,68,68,0.4); padding:48px; } .ds-frame span { position:absolute; width:6px; height:6px; background:#ef4444; } .ds-frame span:nth-child(1){top:-3px;left:-3px} .ds-frame span:nth-child(2){top:-3px;right:-3px} .ds-frame span:nth-child(3){bottom:-3px;left:-3px} .ds-frame span:nth-child(4){bottom:-3px;right:-3px} .ds-eyebrow { color:#ef4444; font:600 11px Inter, sans-serif; letter-spacing:0.3em; text-transform:uppercase; }"
-    },
-    {
-      "name": "Tag Chip",
-      "kind": "chip",
-      "description": "Feature tag: Surface fill, hairline border, 12px radius, 11px bold caps.",
-      "html": "<span class=\"ds-chip\">API Design</span>",
-      "css": ".ds-chip { display:inline-block; border-radius:12px; border:1px solid #262626; background:#0b0b0c; color:#fafafa; padding:14px 24px; font:700 11px Inter, sans-serif; letter-spacing:0.12em; text-transform:uppercase; }"
-    },
-    {
-      "name": "Experience Card",
+      "name": "Flagship Card",
       "kind": "card",
-      "description": "Mono date tag over a Surface card with role, company, description, chips and a native details toggle.",
-      "html": "<div><span class=\"ds-date\">October 2024 - Present</span><article class=\"ds-card\"><h3>Software Engineer</h3><p>Nimbli · Jakarta</p></article></div>",
-      "css": ".ds-date { display:inline-block; border:1px solid #262626; background:#18181b; border-radius:6px; padding:6px 12px; font:400 11px 'JetBrains Mono', monospace; text-transform:uppercase; color:#a3a3a3; } .ds-card { margin-top:12px; border:1px solid #262626; background:#0b0b0c; border-radius:16px; padding:24px; color:#fafafa; font-family:Inter, sans-serif; } .ds-card p { color:#a3a3a3; font-size:14px; }"
-    },
-    {
-      "name": "Certificate Card",
-      "kind": "card",
-      "description": "Off-white paper card with an inset frame, issuer, course title, Playfair name line and an initials seal. No 'verified' claims.",
-      "html": "<article class=\"ds-cert\"><b>Udemy</b><h3>The Complete JavaScript Course</h3><i>Arif Rahman Mubarok</i></article>",
-      "css": ".ds-cert { position:relative; background:#f4f4f2; color:#171717; border-radius:2px; padding:28px; outline:1px solid #d4d4d4; outline-offset:-12px; font-family:Inter, sans-serif; } .ds-cert b { color:#a435f0; font-weight:900; font-size:14px; } .ds-cert i { font-family:'Playfair Display', serif; font-size:18px; }"
+      "description": "Image plus text card for the e-Invoice pipeline, 12px radius, line border, no shadow.",
+      "html": "<article class=\"ds-card\"><p>Alturian Indonesia · Integration lead</p><h3>Bulk e-Invoice submission for Malaysia's IRB</h3></article>",
+      "css": ".ds-card{border:1px solid #e2dfd6;border-radius:12px;background:#f7f6f1;padding:40px;font-family:'IBM Plex Sans',sans-serif}.ds-card p{color:#555b62;font-size:15px}.ds-card h3{font:500 32px Newsreader,serif;color:#16191d}"
     }
   ],
   "narrative": {
-    "northStar": "The Lit Stage",
-    "overview": "A black stage with one soft spotlight: giant 900-weight stacked type in the hero, white fading to grey, then quieter grey detail, mono labels and hairlines, with a few saturated props (blue bolt, amber bracket, red corner marks, green live dot). Each section is its own set piece with its own motion. Layout and feel are adapted from a reference portfolio the owner chose, rebuilt from scratch with no copied code, copy or images; the content stays specific and factual.",
+    "northStar": "The well-set CV",
+    "overview": "A light, calm portfolio set like a carefully printed CV: warm paper, dark ink, Newsreader headings and IBM Plex Sans text. One green accent and one motif (the invoice line item) carry the identity; the content does the rest. Dial ENERGY 2 / RHYTHM 2 / MOTION 1.",
     "keyCharacteristics": [
-      "Dark only: pure black ground, near-black surfaces, one off-white ink.",
-      "Inter at extreme weights does nearly everything; Playfair italic is the single expressive counterpoint, one phrase per headline.",
-      "Grey carries the supporting tier; saturated colour appears only in small props.",
-      "Every section has its own motion idea, built with CSS and small scroll handlers, with a reduced-motion path."
+      "Light only: paper ground, white cards, ink text.",
+      "Serif headings with a single italic accent phrase in the H1.",
+      "Invoice line items for every figure and dated list.",
+      "Hover and focus states are the only motion."
     ],
     "rules": [
       {
-        "name": "The Spotlight Rule",
-        "body": "Colour is a prop, never a fill for whole sections. Saturated colour may cover an icon, dot, cube face or 1px line; large surfaces stay black, near-black or paper white.",
+        "name": "One Accent",
+        "body": "Green only on the H1 accent phrase, the primary button, the flagship figure, link-underline hovers and the focus ring.",
         "section": "colors"
       },
       {
-        "name": "The Sheen Rule",
-        "body": "Display words that need depth use the .sheen white-to-grey text gradient, always beside a solid-white word so the fade reads as light, not as disabled.",
-        "section": "colors"
+        "name": "Line-Item Motif",
+        "body": "Any new figure or dated list uses the label, dotted leader, right-aligned serif figure pattern.",
+        "section": "identity"
       },
       {
-        "name": "The One-Italic Rule",
-        "body": "A headline gets at most one Playfair italic phrase, the softer human half of the sentence. Never a whole heading in the serif.",
-        "section": "typography"
-      },
-      {
-        "name": "The Big-Then-Quiet Rule",
-        "body": "Each section has one shouting element; everything else steps down to body or label size.",
-        "section": "typography"
-      },
-      {
-        "name": "Sparing Shadows",
-        "body": "Shadows only where something physically sits over something else: the stats sheet, the back-to-top button and the paper work cards. Hover feedback is colour, border or a small translate.",
+        "name": "No Shadows",
+        "body": "Depth comes from paper vs white surfaces and 1px lines.",
         "section": "elevation"
       },
       {
-        "name": "Dim Contrast",
-        "body": "Dim was raised from #71717a to #85858e so it passes 4.5:1 on black, Surface and Surface Raised (4.85:1 at worst). Re-check all three surfaces before darkening it or adding a grey.",
-        "section": "colors"
+        "name": "Motion 1",
+        "body": "No scroll reveals, counters, marquees or loops.",
+        "section": "motion"
       }
     ],
     "dos": [
-      "Do keep large surfaces black or near-black and spend colour on small props.",
-      "Do keep every claim factual and traceable to src/data/profile.ts.",
-      "Do give every new scroll or keyframe effect a reduced-motion path.",
-      "Do check new layouts at 390px for sideways scroll."
+      "Do keep every claim traceable to the CV.",
+      "Do use the line-item motif for figures and dates.",
+      "Do check 390px for overflow and 44px tap targets.",
+      "Do keep text contrast at 4.5:1 or above."
     ],
     "donts": [
-      "Don't darken Dim below #85858e without re-checking AA contrast on every surface.",
-      "Don't copy text, images or code from the reference site.",
-      "Don't invent screenshots, testimonials or verification badges.",
-      "Don't reuse --font-* names for next/font variables; Tailwind v4's @theme owns them."
+      "Don't add scroll or looping animation.",
+      "Don't spread the green accent.",
+      "Don't add dates or numbers not on the CV.",
+      "Don't put GitHub in the Contact band."
     ]
   }
 }

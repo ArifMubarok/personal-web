@@ -1,36 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #000000;
-  --surface: #0b0b0c;
-  --surface-2: #18181b;
-  --line: #262626;
-  --ink: #fafafa;
-  --muted: #a3a3a3;
-  --dim: #85858e;
-  --accent: #ef4444;
+  /* Paper and ink: the page reads like a printed CV. */
+  --bg: #f7f6f1;
+  --surface: #ffffff;
+  --line: #e2dfd6;
+  --ink: #16191d;
+  --muted: #555b62;
+  /* One accent, kept for the headline phrase, the primary action and link hovers. */
+  --accent: #0b6e4f;
 
-  --margin-outer: clamp(16px, 5vw, 96px);
-  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --margin-outer: clamp(16px, 5vw, 64px);
 }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);
-  --color-surface-2: var(--surface-2);
   --color-line: var(--line);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
-  --color-dim: var(--dim);
   --color-accent: var(--accent);
-  --font-sans: var(--nf-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--nf-playfair), Georgia, serif;
-  --font-mono: var(--nf-mono), ui-monospace, monospace;
-  --font-brush: var(--nf-brush), cursive;
+  --font-sans: var(--nf-plex), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--nf-newsreader), Georgia, serif;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
   background: var(--bg);
 }
 
@@ -38,175 +34,59 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-sans);
-  line-height: 1.5;
+  font-size: 1.0625rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
 }
 
 ::selection {
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--accent);
+  color: #fff;
+}
+
+a[href],
+button:not(:disabled),
+summary {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
 
 :focus-visible {
-  outline: 2px solid currentColor;
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
+  border-radius: 2px;
 }
 
-a,
-button {
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
-}
-
-button {
-  font: inherit;
-  color: inherit;
-}
-
-.credits a {
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-/* ---- type helpers ---- */
-.eyebrow {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-}
-
-.display {
-  font-weight: 900;
-  letter-spacing: -0.05em;
-  line-height: 0.85;
-}
-
-/* White fading to grey across a word, like light falling off. */
-.sheen {
-  background: linear-gradient(100deg, #ffffff 0%, #ffffff 35%, #8a8a8a 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-/* ---- reveal-on-scroll ---- */
-.reveal {
-  opacity: 0;
-  transform: translateY(28px);
-  filter: blur(6px);
-  transition:
-    opacity 0.8s var(--ease-standard),
-    transform 0.8s var(--ease-standard),
-    filter 0.8s var(--ease-standard);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-
-.reveal.is-visible {
-  opacity: 1;
-  transform: none;
-  filter: none;
-}
-
-/* ---- marquees ---- */
-.marquee {
+/* Identity motif: an invoice line item. Label, dotted leader, figure on the right. */
+.line-item {
   display: flex;
-  width: max-content;
-  animation: marquee var(--marquee-speed, 40s) linear infinite;
+  align-items: baseline;
+  gap: 0.75rem;
 }
 
-.marquee[data-reverse] {
-  animation-direction: reverse;
+.line-item::after {
+  content: "";
+  order: 1;
+  flex: 1 1 2rem;
+  min-width: 1.5rem;
+  border-bottom: 2px dotted #c4bfb2;
+  transform: translateY(-0.3em);
 }
 
-.marquee-mask {
-  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-/* ---- hero spotlight ---- */
-.spotlight {
-  background:
-    radial-gradient(60% 55% at 50% 45%, rgba(255, 255, 255, 0.09), transparent 70%),
-    conic-gradient(from 200deg at 50% -10%, transparent 0deg, rgba(255, 255, 255, 0.06) 20deg, transparent 45deg),
-    conic-gradient(from 115deg at 50% -10%, transparent 0deg, rgba(255, 255, 255, 0.05) 20deg, transparent 45deg);
-}
-
-/* ---- CSS cube ---- */
-.cube-scene {
-  perspective: 900px;
-}
-
-.cube {
-  --s: clamp(150px, 20vw, 240px);
-  position: relative;
-  width: var(--s);
-  height: var(--s);
-  transform-style: preserve-3d;
-  animation: cube-spin 18s linear infinite;
-}
-
-.cube-face {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  border: 3px solid #000;
-  border-radius: 6px;
-  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.18), transparent 45%, rgba(0, 0, 0, 0.35));
-  backface-visibility: hidden;
-}
-
-.cube-face:nth-child(1) { transform: rotateY(0deg) translateZ(calc(var(--s) / 2)); }
-.cube-face:nth-child(2) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
-.cube-face:nth-child(3) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
-.cube-face:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
-.cube-face:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
-.cube-face:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
-
-@keyframes cube-spin {
-  from {
-    transform: rotateX(-24deg) rotateY(0deg) rotateZ(8deg);
-  }
-  to {
-    transform: rotateX(-24deg) rotateY(360deg) rotateZ(8deg);
-  }
-}
-
-/* ---- live dot ---- */
-.pulse {
-  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  70% {
-    box-shadow: 0 0 0 8px rgba(34, 197, 94, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
-  }
+.line-item > :last-child {
+  order: 2;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-    filter: none;
-    transition: none;
+  html {
+    scroll-behavior: auto;
   }
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }

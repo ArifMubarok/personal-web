@@ -1,22 +1,21 @@
 import type { Metadata } from "next";
-import { Alex_Brush, Inter, JetBrains_Mono, Playfair_Display } from "next/font/google";
+import { IBM_Plex_Sans, Newsreader } from "next/font/google";
 import "./globals.css";
-import RevealObserver from "@/components/RevealObserver";
 
-const inter = Inter({ subsets: ["latin"], variable: "--nf-inter", display: "swap" });
-const playfair = Playfair_Display({
+// Newsreader for headings: a text serif with optical sizes, so the page reads like a set document.
+// IBM Plex Sans for body: engineered, plain, with clear tabular figures for dates and numbers.
+const newsreader = Newsreader({ subsets: ["latin"], variable: "--nf-newsreader", display: "swap" });
+const plex = IBM_Plex_Sans({
   subsets: ["latin"],
-  style: ["italic"],
-  variable: "--nf-playfair",
+  weight: ["400", "500", "600"],
+  variable: "--nf-plex",
   display: "swap",
 });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--nf-mono", display: "swap" });
-const brush = Alex_Brush({ subsets: ["latin"], weight: "400", variable: "--nf-brush", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Arif Rahman Mubarok — Software Engineer",
+  title: "Arif Rahman Mubarok, Software Engineer",
   description:
-    "Software Engineer specializing in Malaysia's IRB-compliant e-Invoice integration and large-scale retail systems (POS, ERP, Loyalty) for clients in Indonesia and Malaysia.",
+    "Software Engineer in Jakarta building Malaysia's IRB-compliant e-Invoice integration and retail systems (POS, ERP, Loyalty) for clients in Indonesia and Malaysia.",
 };
 
 export default function RootLayout({
@@ -25,19 +24,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${inter.variable} ${playfair.variable} ${mono.variable} ${brush.variable} h-full`}
-    >
-      <body className="min-h-full">
+    <html lang="en" className={`${newsreader.variable} ${plex.variable}`}>
+      <body>
         <a
           href="#main-content"
-          className="fixed left-4 top-4 z-[100] -translate-y-20 rounded-full bg-ink px-4 py-3 text-[15px] font-semibold text-bg transition-transform focus:translate-y-0"
+          className="fixed left-4 top-4 z-[100] -translate-y-24 rounded-md bg-ink px-4 py-3 text-sm font-medium text-white focus:translate-y-0"
         >
           Skip to content
         </a>
         {children}
-        <RevealObserver />
       </body>
     </html>
   );

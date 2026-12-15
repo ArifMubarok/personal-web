@@ -1,33 +1,22 @@
-import Nav from "@/components/Nav";
-import Hero from "@/components/Hero";
-import CoreFocus from "@/components/CoreFocus";
-import Stats from "@/components/Stats";
-import WordBand from "@/components/WordBand";
-import About from "@/components/About";
-import Features from "@/components/Features";
-import Projects from "@/components/Projects";
+import Header from "@/components/Header";
+import Intro from "@/components/Intro";
 import Experience from "@/components/Experience";
-import Certifications from "@/components/Certifications";
+import Work from "@/components/Work";
+import Skills from "@/components/Skills";
 import Contact from "@/components/Contact";
-import BackToTop from "@/components/BackToTop";
 
+// Order follows how a recruiter reads a CV: who and what, proof, roles, work, credentials, how to reach me.
 export default function Home() {
   return (
     <>
-      <Nav />
+      <Header />
       <main id="main-content">
-        <Hero />
-        <CoreFocus />
-        <Stats />
-        <WordBand text="Engineer" />
-        <About />
-        <Features />
-        <Projects />
+        <Intro />
         <Experience />
-        <Certifications />
+        <Work />
+        <Skills />
         <Contact />
       </main>
-      <BackToTop />
     </>
   );
 }

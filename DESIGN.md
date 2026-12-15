@@ -1,352 +1,129 @@
 ---
-name: Arif Rahman Mubarok — Personal Site
-description: A software engineer's portfolio set like a dark gallery poster — giant stacked type under a spotlight, with quiet grey detail underneath.
+name: Arif Rahman Mubarok, Personal Site
+description: A light, calm portfolio set like a well-printed CV, with invoice line items as its one recurring motif.
+dial: "ENERGY 2 / RHYTHM 2 / MOTION 1"
 colors:
-  stage-black: "#000000"
-  surface: "#0b0b0c"
-  surface-raised: "#18181b"
-  hairline: "#262626"
-  ink: "#fafafa"
-  muted: "#a3a3a3"
-  dim: "#85858e"
-  signal-red: "#ef4444"
+  paper: "#f7f6f1"
+  surface: "#ffffff"
+  line: "#e2dfd6"
+  leader: "#c4bfb2"
+  ink: "#16191d"
+  muted: "#555b62"
+  accent: "#0b6e4f"
+  accent-hover: "#0a5c42"
 typography:
-  display:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(3.25rem, 11.5vw, 10rem)"
-    fontWeight: 900
-    lineHeight: 0.85
-    letterSpacing: "-0.05em"
-  headline:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2rem, 5vw, 5rem)"
-    fontWeight: 900
-    lineHeight: 1.05
-    letterSpacing: "-0.05em"
-  quote:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.25rem, 6vw, 5.25rem)"
-    fontWeight: 700
-    lineHeight: 1.02
-    letterSpacing: "-0.04em"
-  accent-serif:
-    fontFamily: "Playfair Display, Georgia, serif"
-    fontStyle: "italic"
-    fontWeight: 400
+  heading:
+    fontFamily: "Newsreader, Georgia, serif"
+    fontWeight: 500
+    letterSpacing: "-0.015em to -0.02em"
   body:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "16px"
+    fontFamily: "IBM Plex Sans, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "17px"
     fontWeight: 400
-    lineHeight: 1.5
-  eyebrow:
-    fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "11px"
-    fontWeight: 600
-    letterSpacing: "0.3em"
-    textTransform: "uppercase"
-  mono-label:
-    fontFamily: "JetBrains Mono, ui-monospace, monospace"
-    fontSize: "11px"
-    fontWeight: 700
-    letterSpacing: "0.3em–0.5em"
-    textTransform: "uppercase"
-  signature:
-    fontFamily: "Alex Brush, cursive"
-    fontSize: "2.25rem"
-    fontWeight: 400
+    lineHeight: 1.6
+  figure:
+    fontFamily: "Newsreader, Georgia, serif"
+    fontWeight: 500
+    fontVariantNumeric: "tabular-nums"
 rounded:
-  square: "0px"
-  chip: "12px"
-  card: "16px"
-  panel: "28px"
-  sheet: "48px–80px (top corners only)"
-  pill: "9999px"
+  control: "6px"
+  card: "12px"
 spacing:
-  container-margin: "clamp(16px, 5vw, 96px)"
-  section-padding: "112px–160px vertical"
-  content-max: "1100px–1340px"
-components:
-  button-primary:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.stage-black}"
-    rounded: "{rounded.pill}"
-    padding: "20px 40px"
-  button-outline:
-    backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.pill}"
-    padding: "20px 40px"
-  icon-button:
-    backgroundColor: "{colors.surface-raised}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.pill}"
-    size: "40px"
+  container-margin: "clamp(16px, 5vw, 64px)"
+  content-max: "1152px (max-w-6xl)"
+  section-padding: "80px mobile, 112px desktop"
 ---
 
-# Design System: Arif Rahman Mubarok — Personal Site
+# Design System: Arif Rahman Mubarok, Personal Site
 
 ## Overview
 
-**Creative North Star: "The Lit Stage"**
+**North star: "The well-set CV."** The site should read like a CV a careful typesetter printed: warm
+paper, dark ink, a serif for headings, and every fact easy to find. The goal set by the owner was a
+fresh feel with the CV's message landing clearly, so the content does the work and the design stays
+out of its way.
 
-The page is a black stage with one soft spotlight on it. The hero is a poster: three lines of 900-weight
-type ("BACKEND & / SOFT⚡WARE / EN‹/›GINEER") so large they become the layout, with the words fading from
-white into grey as if the light falls off across them. Everything after the hero steps down in volume:
-grey running text, mono labels, hairline borders, and a few saturated colour hits (a blue bolt, an amber
-code bracket, a red corner mark, a green live dot) that act like stage props rather than a palette.
+Design read: a personal CV and portfolio for recruiters and potential clients, in a light editorial
+document style. **Dial: ENERGY 2 / RHYTHM 2 / MOTION 1.**
 
-The layout follows a gallery-portfolio rhythm adapted from a reference site the owner chose
-(syahrilarfianalmazril.my.id). Its structure and feel were rebuilt from scratch; no code, copy or images
-were copied. Each section is a different set piece: a red-cornered quote frame, a rounded sheet that
-slides over it, a giant word that drifts sideways, logo marquees, spinning CSS cubes, a stack of pinned
-work cards, an alternating timeline, paper-white certificate cards, and tilted ribbons over the contact
-block.
+- ENERGY 2: one confident serif headline with a green accent phrase; everything else is quiet.
+- RHYTHM 2: sections share one container and heading style, with a few deliberate breaks (a white
+  band for Selected work, a dark band for Contact, a flagship card, a three-column credentials block).
+- MOTION 1: hover and focus states only. No scroll reveals, counters, marquees or loops.
 
-The content stays specific to Arif: e-Invoice batching, retail POS/ERP/Loyalty systems, quantified
-figures. The theatre is in the type and motion; the words stay plain and factual.
-
-**Key characteristics:**
-- Dark only. Pure black ground (`#000`), near-black surfaces, one off-white ink.
-- One sans (Inter) doing nearly everything at extreme weights (900 display, 700 headings), with
-  Playfair Display italic as the single expressive counterpoint inside headlines.
-- Grey is the main supporting colour; saturated colour appears only in small, purposeful props.
-- Every section has its own motion idea, all of it scroll- or CSS-driven, with no animation library.
+**Identity motif: the invoice line item.** A label, a dotted leader, and a right-aligned figure in the
+serif, like a row on an invoice or ledger. It ties the page to Arif's e-Invoice work and appears in the
+"At a glance" card, the GPA row and the certification list (`.line-item` in `globals.css`).
 
 ## Colors
 
-### Ground and surfaces
-- **Stage Black** (`#000000`, `--bg`): the page ground and the text colour on white buttons.
-- **Surface** (`#0b0b0c`, `--surface`): cards, chips, the footer bar and the experience cards.
-- **Surface Raised** (`#18181b`, `--surface-2`): the active nav pill, icon buttons, date tags, and
-  the "ENGINEER" word band.
-- **Hairline** (`#262626`, `--line`): every border and divider. Borders are always 1px hairlines.
+| Token | Hex | Use | Contrast on paper |
+|---|---|---|---|
+| paper | `#f7f6f1` | page ground | |
+| surface | `#ffffff` | cards, the Selected work band | |
+| line | `#e2dfd6` | borders and dividers | decorative |
+| leader | `#c4bfb2` | dotted leaders in line items | decorative |
+| ink | `#16191d` | headings, body, the Contact band | 16.3:1 |
+| muted | `#555b62` | secondary text | 6.3:1 (6.9:1 on white) |
+| accent | `#0b6e4f` | headline phrase, primary button, the "50" figure, focus ring | 5.8:1 (white on accent 6.3:1) |
 
-### Text
-- **Ink** (`#fafafa`, `--ink`): headings, primary text, and the fill of primary buttons and the
-  back-to-top button. 20:1 on black.
-- **Muted** (`#a3a3a3`, `--muted`): body copy, secondary lines, logo labels. 8.3:1 on black, so it's
-  safe at any size.
-- **Dim** (`#85858e`, `--dim`): the quietest tier, for mono labels, eyebrow text and some small
-  descriptions. 5.74:1 on black, 5.38:1 on Surface and 4.85:1 on Surface Raised, so it passes WCAG AA
-  for small text everywhere. It was raised from `#71717a`, which failed AA (4.35:1 on black). Don't push
-  it darker again.
+**Why green:** a fresh, calm colour that reads as "settled and correct" (ledgers, approvals) rather than
+the default tech blue or purple. **One accent rule:** green appears only on the headline's key phrase,
+the primary "Email me" button, the flagship's "50" figure, link-underline hovers and the focus ring.
+Never on backgrounds, icons or decoration.
 
-### Accent and props
-- **Signal Red** (`#ef4444`, `--accent`): the Core Focus frame, its corner squares, its eyebrow and
-  note line, and the bullet dots in the Achievements card. 5.6:1 on black. It's the only colour token
-  that is themed.
-- **Prop colours** (Tailwind defaults, used inline, not tokens): sky-400 bolt and amber-400 code bracket
-  in the hero, green-500 live dot on the stats pill, `#8fae3c` ball in the word band, a
-  violet-500 → blue-500 → sky-400 gradient on the experience rail, and six saturated cube-face colours
-  per feature. Brand logos in the tech marquee use each brand's own colour, except Angular (`#dd0031`)
-  and Express (`#e5e5e5`), which are lightened so they show on black.
-
-### Named rules
-**The Spotlight Rule.** Colour is a prop, never a fill for whole sections. A saturated colour may cover
-an icon, a dot, a cube face or a 1px line. Large surfaces stay black, near-black or (for the
-certificate cards and the work card) paper white.
-
-**The Sheen Rule.** Display words that need extra depth use the `.sheen` gradient (white to `#8a8a8a`,
-clipped to the text). Use it on display type only, and pair a sheened word with a solid-white word
-nearby so the fade reads as light, not as a disabled state.
+**Theme:** light only, on purpose. The product is a document meant to be read and printed by
+recruiters; a fixed paper-and-ink theme supports that, and there is no toggle to maintain.
 
 ## Typography
 
-**Faces** (all via `next/font/google`, self-hosted at build time):
-- **Inter** (`--font-sans`): everything by default.
-- **Playfair Display italic** (`--font-serif`): one phrase per headline at most ("hands-on
-  engineering", "one course at a time", "back-office systems"), plus the name line on certificate
-  cards.
-- **JetBrains Mono** (`--font-mono`): the nav clock, date tags, "Feature — 01" counters, the page
-  counter and the hero's place line.
-- **Alex Brush** (`--font-brush`): the "Arif" signature in Core Focus only.
+- **Newsreader** (headings, figures): a text serif with optical sizes. It makes the page read as a
+  set document rather than an app, and its figures look good large in the line items.
+- **IBM Plex Sans** (body, UI): plain, engineered, very legible at small sizes, with clear tabular
+  numerals for dates. It suits an engineer's CV without leaning on a trendy default.
+- Sizes: H1 `clamp(2.4rem, 5.2vw, 4.4rem)`; section titles `clamp(2rem, 3.6vw, 2.75rem)`; role and
+  card titles 20–34px; body 17px; secondary text 15px. Nothing below 14px.
+- One italic: the accent phrase in the H1. No uppercase tracked labels, no monospace.
 
-The next/font CSS variables are named `--nf-*` on purpose: Tailwind v4's `@theme` already owns
-`--font-mono` and friends, and reusing those names creates a circular variable.
+## Layout and sections
 
-### Hierarchy
-- **Display** (900, `clamp(3.25rem, 11.5vw, 10rem)`, line-height 0.85, -0.05em, uppercase): the hero
-  lines. The "About me" title uses a larger cut (`clamp(4rem, 13vw, 11rem)`) with the same settings,
-  and the word band uses `clamp(5rem, 16vw, 15rem)`.
-- **Headline** (900, `clamp(2rem, 5vw, 5rem)`, -0.05em to -0.06em): section titles (statistics,
-  Professional Journey, certifications, contact). Feature titles are the same weight, uppercase,
-  `clamp(2.5rem, 5vw, 4rem)`, one word per line.
-- **Quote** (700, `clamp(2.25rem, 6vw, 5.25rem)`, -0.04em): the Core Focus statement, with a dimmed
-  middle clause and a Playfair italic close.
-- **Body**: 16px Inter in Muted; 18–20px for feature descriptions and the Core Focus lead line.
-- **Eyebrow** (`.eyebrow`: 11px, 600, 0.3em tracking, uppercase): section kickers such as "Core focus",
-  "My short story" and "Tech stack & ecosystem".
-- **Mono label** (11px, 700, 0.3–0.5em tracking, uppercase): counters, dates and the clock.
+Order follows how a recruiter reads a CV:
 
-### Named rules
-**The One-Italic Rule.** A headline gets at most one Playfair italic phrase, and it's always the
-softer, human half of the sentence. Never set a whole heading in the serif.
+1. **Header** (sticky, solid paper, bottom border): name, four section links, a "Résumé (PDF)"
+   button. Below `md` the links move into a Menu button (`aria-expanded`, closes on Escape and after a
+   link is chosen).
+2. **Intro:** a one-line identity strip, the H1 positioning statement, a summary, actions (Email me,
+   Read my résumé, LinkedIn, GitHub), the availability line, and the "At a glance" card with the
+   portrait and four CV figures as line items.
+3. **Experience:** each role in two columns (dates and location on the left, role, description,
+   "What I delivered" and stack on the right). Achievements are always visible, not collapsed.
+4. **Selected work** (white band): the IRB e-Invoice pipeline as a flagship card with the ledger photo
+   and the "50" figure, then the other four items as a two-column list. The flagship gets the space
+   because it is the differentiator in PRODUCT.md.
+5. **Skills and education:** stack and languages, education with GPA and honours, certifications as
+   line items.
+6. **Contact** (dark ink band): a direct question to the reader, then three large actions (email with
+   the address visible, LinkedIn, résumé). GitHub stays out of this area per PRODUCT.md.
+7. **Footer:** copyright and the ledger photo credit.
 
-**The Big-Then-Quiet Rule.** Each section has one shouting element (display word, quote, headline) and
-everything else steps down to Body or label size. Two competing display-size elements in one viewport
-is a bug.
+## Shapes, depth and motion
 
-## Layout
+- Radii: 6px for controls, 12px for cards, 6px for the portrait. No pills.
+- No shadows. Depth comes from paper vs white surfaces and 1px lines.
+- Hover: buttons darken or invert, text links move their underline to green. Focus: a 2px green
+  outline with offset. `cursor: pointer` is set once in the base layer.
+- Smooth anchor scrolling is turned off under `prefers-reduced-motion`.
 
-- The outer margin is `--margin-outer: clamp(16px, 5vw, 96px)`, applied as inline padding on every
-  section, so phones keep a 16px gutter.
-- Content widths sit between 1100px (statistics) and 1340px (Core Focus, About, Experience,
-  certifications). The hero type block is 1280px.
-- Sections breathe with 112–160px of vertical padding. The work intro is `min-h-[80svh]` and each work
-  card is a full `h-svh` sticky panel.
-- `body` uses `overflow-x: clip` so tilted ribbons and marquees never create sideways scroll. Verified at
-  390px and 1440px.
+## Do's and don'ts
 
-### Section sequence
-1. **Nav** (fixed): Jakarta clock (mono) on the left, a pill of section links in the centre (hidden
-   below `md`), and GitHub/LinkedIn icon buttons on the right. The active link follows scroll.
-2. **Hero:** spotlight background, three display lines aligned right / centre / left, the intro and
-   availability notes tucked into the first and last lines on `lg` (stacked below the type on smaller
-   screens), a vertical "Available for opportunity" tab, and a hairline with "Jakarta, ID — year" and a
-   round arrow button.
-3. **Core Focus:** a 1px red-tinted frame with 6px red corner squares, a quote, then a three-column
-   row (lead line, Scope & Platform, Integration + signature).
-4. **Statistics:** a sheet with 48–80px rounded top corners that overlaps the previous section
-   (`-mt-10`, upward shadow), a live-dot pill, a headline, a four-up counter bar with dashed dividers,
-   and four detail cards.
-5. **Word band:** "ENGINEER" in grey on Surface Raised, translated sideways as the band crosses the
-   viewport.
-6. **About:** "About me" display title, a grayscale portrait card (colour on hover) with a tilted
-   "Team lead" sticker, the bio, education and location, then two logo marquees running in opposite
-   directions.
-7. **Features:** three alternating rows, each a spinning CSS cube and a "Feature — 0n" block with an
-   uppercase title, body copy and tag chips.
-8. **Work:** an intro line, then five sticky full-screen panels that stack over each other. Each panel
-   has a tinted background (blurred photo or a faint giant figure) and a paper-white three-column card.
-   A "Page n / 5" counter pins bottom-left on `sm` and up.
-9. **Experience:** a centred headline and a three-column timeline. Cards alternate above and below a
-   gradient rail on `lg`, and become a plain list below `lg`.
-10. **Certifications:** headline with an italic tail, then a 3-column grid of paper certificate cards
-    plus one dark Achievements card.
-11. **Contact and footer:** two counter-tilted marquee ribbons (roles and stack), the "Let's Build
-    Something Reliable Together" headline, Hire Me and View My Resume buttons, a rounded footer bar (LinkedIn and email only; GitHub stays out of
-    the contact area on purpose, see PRODUCT.md), and
-    image credits.
-12. **Back to top:** a fixed white circle that fades in after one viewport of scroll.
+**Do**
+- Keep every claim traceable to `src/data/profile.ts` and the CV.
+- Use the line-item motif for any new figure or dated list.
+- Check new copy for em dashes (the codebase has none) and generic CTAs.
+- Check 390px for sideways scroll and 44px tap targets.
 
-## Elevation & Depth
-
-Depth comes mostly from tone steps (Black → Surface → Surface Raised) and hairlines. Shadows are used
-sparingly and only where something physically sits over something else:
-- the statistics sheet's upward shadow (`0 -30px 60px rgba(0,0,0,.8)`) as it slides over Core Focus;
-- the back-to-top button (`0 10px 40px rgba(0,0,0,.6)`);
-- the paper work cards (`shadow-2xl`) floating over their blurred backdrop.
-
-No other component casts a shadow. Hover feedback is a border brightening, a colour swap or a small
-translate (-2px to -6px), never a new shadow.
-
-## Shapes
-
-- **Square**: the Core Focus frame and its corner marks, and the work cards.
-- **12px**: tag chips in Features.
-- **16px**: the counter bar, detail cards and experience cards.
-- **28px**: the portrait card, the word band and the footer bar.
-- **48–80px top corners**: the statistics sheet.
-- **Pill**: the nav, every button, icon buttons, tech chips and the stats pill.
-- **2px**: certificate cards, which read as paper, with an inset 1px border as a printed frame.
-
-## Motion
-
-All motion is CSS keyframes or a small `requestAnimationFrame`/`IntersectionObserver` handler in a
-client component. There's no animation library.
-
-- **Reveal** (`.reveal` + `RevealObserver`): opacity 0→1, translateY 28px→0 and blur 6px→0 over 0.8s
-  with `cubic-bezier(0.16, 1, 0.3, 1)`, staggered through `--reveal-delay`.
-- **CountUp:** headline stats count from 0 with ease-out-quart over 1.6s the first time 40% of the
-  number is visible. Values are written straight to `textContent` (no React state), and the server
-  render holds the final value.
-- **WordBand:** the band's scroll progress maps to a `translate3d` across the word's overflow width.
-- **Marquee** (`.marquee`): a 0→-50% translate on a doubled track. `--marquee-speed` sets the duration
-  and `data-reverse` flips the direction. Edges fade through `.marquee-mask`.
-- **Cube** (`.cube`): an 18s linear Y-rotation at a fixed X/Z tilt, offset per feature with a negative
-  `animation-delay`.
-- **Sticky stack:** `position: sticky` panels, plus an IntersectionObserver for the page counter.
-- **Pulse:** the green live dot's ring.
-- **Reduced motion:** `prefers-reduced-motion: reduce` turns off reveals, keyframes and smooth scroll,
-  and CountUp and WordBand skip their animation.
-
-## Components
-
-### Buttons
-- **Primary** (`button-primary`): Ink pill, black text, 20×40px padding, 18px bold label with a
-  leading icon ("Hire Me"). Hover lifts 2px.
-- **Outline** (`button-outline`): transparent pill with a Hairline border and an Ink label ("View My
-  Resume"). Hover brightens the border.
-- **Icon button:** a 40px Surface Raised circle with an 18px stroke icon; hover inverts to Ink on black.
-- **Round arrow / back to top:** 48–56px Ink circles with a black arrow.
-
-### Nav pill
-A rounded track (black at 50%, `backdrop-blur`, Hairline border) holding the section links. The active
-link gets a Surface Raised pill and Ink text; the others are Muted and turn Ink on hover.
-
-### Core Focus frame
-A 1px `signal-red/40` border with four 6px red squares sitting on the corners. It's the one place red
-is used for structure.
-
-### Stat counter bar
-Four cells (2×2 on phones) with dashed Hairline dividers, a label in 11px Muted caps and a 900-weight
-figure with a smaller suffix.
-
-### Feature cube
-Six 3px-black-bordered faces, each a saturated colour with a white-to-black sheen gradient and a black
-pill label. It's decorative and `aria-hidden`.
-
-### Work card
-A paper-white (`#fafafa`) three-column card on a tinted full-screen panel: number, category and summary
-on the left; image or giant figure in the centre; title, year, detail and an optional GitHub link on
-the right. Photos are grayscale until hover.
-
-### Experience card
-A mono date tag above a Surface card with role, company, a one-line description, tech chips and a
-native `<details>` "View details" holding the achievements.
-
-`<details>` collapse was checked in Chromium (Playwright): closed cards measure 41px and expand when
-opened. The inner list still reports its full height through `getBoundingClientRect()` while hidden,
-so measure the `<details>` element itself, not its children. An earlier version of this doc warned
-against native `<details>` because of a misleading measurement like that.
-
-### Certificate card
-An off-white (`#f4f4f2`) card with an inset frame, the issuer name in its brand colour, the course
-title, Arif's name in Playfair italic, the date, and a dashed seal with the issuer's initials. Don't
-add "Verified" or similar claims unless a real verification link exists.
-
-### Ribbons
-Two marquee strips tilted ±4°: roles in bold Ink caps on black, and the stack in mono Dim caps on
-Surface Raised. Both are `aria-hidden`.
-
-## Imagery
-
-- The portrait (`/profile.webp`) is grayscale until hover.
-- The work panels reuse two credited archival photos (Account Book Ledger, CC0; Servers in a Rack,
-  CC BY-SA 3.0), shown grayscale in the card and blurred at 40% opacity behind it. Credits live in the
-  footer and must stay while those images are used.
-- Panels without a picture use a giant 900-weight figure ("400K+", "1,000+", "5P") instead of an
-  invented screenshot.
-- Tech logos come from the `simple-icons` package as inline SVG paths, so there are no remote requests.
-
-## Do's and Don'ts
-
-### Do
-- **Do** keep large surfaces black or near-black, and spend colour on small props.
-- **Do** pair each display or headline element with quiet Muted/Dim detail so one thing shouts per
-  section.
-- **Do** keep every claim factual and traceable to the CV (`src/data/profile.ts`). The design is loud;
-  the copy isn't.
-- **Do** give every new scroll or keyframe effect a reduced-motion path.
-- **Do** check new layouts at 390px for sideways scroll; tilted and marquee elements must stay inside
-  `overflow-x: clip`.
-
-### Don't
-- **Don't** darken Dim below `#85858e`, or add a new grey, without re-checking 4.5:1 on all three
-  surfaces.
-- **Don't** add a second italic phrase, a second accent colour token, or a light theme without
-  revisiting this document.
-- **Don't** copy text, images or code from the reference site; it's another person's portfolio.
-- **Don't** invent screenshots, testimonials or verification badges.
-- **Don't** reuse `--font-*` names for next/font variables (see Typography).
+**Don't**
+- Add scroll animations, counters or looping motion; the dial is MOTION 1.
+- Spread the green beyond its listed uses.
+- Add years or numbers to the work items that are not on the CV.
+- Add a GitHub link to the Contact band.
