@@ -171,7 +171,7 @@ export const certifications: Certification[] = [
 export const socials = {
   github: "https://github.com/ArifMubarok",
   linkedin: "https://www.linkedin.com/in/arifrm",
-  resume: "https://drive.google.com/file/d/1v9fqhs0XGwm3B6y-BeQ9hP4OF5GPNsQP/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1FAH2NxDEby_eKq28dCSgqxBR6k0-PrNC/view?usp=sharing",
 };
 
 // ---- Page copy. Every claim here traces back to the CV data above. ----
